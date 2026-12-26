@@ -20,7 +20,6 @@ py -3.12 -m venv .venv
 .venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
 ```
-
 The first Vietnamese synthesis request may require downloading the VieNeu-TTS model. Model and dependency availability can vary by platform and version.
 
 ### Desktop app
@@ -56,4 +55,4 @@ This is an initial source snapshot. It has not yet been verified against a clean
 
 ## License
 
-The project is awaiting a license decision by its owner. Public visibility alone does not grant permission to redistribute or reuse the source code. Third-party models and libraries retain their own licenses and terms.
+The project source code is licensed under the [MIT License](LICENSE). Third-party models and libraries retain their own licenses and terms.
