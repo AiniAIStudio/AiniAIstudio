@@ -1,0 +1,5 @@
+vieneu
+edge-tts
+soundfile
+librosa
+gradio
